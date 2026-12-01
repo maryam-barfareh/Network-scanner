@@ -1,4 +1,4 @@
-# Network-scanner
+# Network-Scanner
 Lightweight Python network scanner for discovering active devices on a local network.
 
 ## Features
